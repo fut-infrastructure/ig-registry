@@ -9111,12 +9111,12 @@
       "editions": [
         {
           "name": "Releases",
-          "ig-version": "11.0.5",
-          "package": "dk.ehealth.sundhed.fhir.ig.core#11.0.5",
+          "ig-version": "11.0.6",
+          "package": "dk.ehealth.sundhed.fhir.ig.core#11.0.6",
           "fhir-version": [
             "4.0.1"
           ],
-          "url": "http://ehealth.sundhed.dk/fhir/11.0.5"
+          "url": "http://ehealth.sundhed.dk/fhir/11.0.6"
         }
       ]
     },
@@ -10207,7 +10207,7 @@
       "name": "FUT test data",
       "category": "Test data",
       "npm-name": "dk.ehealth.sundhed.fhir.ig.testdata",
-      "description": "Test data resources for the Danish eHealth Infrastructure, defined in FSH against the profiles of its Implementation Guide.",
+      "description": "The Danish eHealth Infrastructure Implementation Guide defines a set of FHIR profiles with extensions and bindings needed to create interoperable, quality-focused applications.",
       "authority": "Den telemedicinske infrastruktur (eHealth Infrastructure)",
       "country": "dk",
       "history": "http://ehealth.sundhed.dk/testdata/history.html",
