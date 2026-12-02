@@ -9111,12 +9111,12 @@
       "editions": [
         {
           "name": "Releases",
-          "ig-version": "11.0.6",
-          "package": "dk.ehealth.sundhed.fhir.ig.core#11.0.6",
+          "ig-version": "11.0.7",
+          "package": "dk.ehealth.sundhed.fhir.ig.core#11.0.7",
           "fhir-version": [
             "4.0.1"
           ],
-          "url": "http://ehealth.sundhed.dk/fhir/11.0.6"
+          "url": "http://ehealth.sundhed.dk/fhir/11.0.7"
         }
       ]
     },
